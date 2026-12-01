@@ -14,4 +14,8 @@ I began with spawning some primitives to make the wall behind the paddles, as we
 
 ## 1 12 2026
 
-Resuming my work, I began work on rotating the paddles on the stage. This was done through having the Hinge Joint component
+Resuming my work, I began work on rotating the paddles on the stage. This was done through having the Hinge Joint component alongside some scripting and the inputActions component which allowed me to bind the rotation of the paddles to a key. However, I had significant troubles due to an issue with the mesh collider of the paddle not responding to the ball. Switching to a box collider restored collision, but broke the rotation from the hinge joint.
+
+This left me quite puzzled for a few hours, and after consulting Paul and combing the internet, I eventually learned I could superimpose a child object over the flipper with a simpler collider, have that collide with the ball and make it invisible, giving the illusion of the paddle colliding. After applying some layer tags to both the Ball and the capsule collider child object, and altering layer collision properties in the physics settings in the project, I was able to have a seamless appearance of the paddles hitting the ball.
+
+For the most part, this concludes my work on the first component, as I move on to the next which will be the Bumper/Kicker/Slingshot. I will attempt to label them with tags pre-emptively to make future scripting for mechanics such as points easier.
