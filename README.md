@@ -30,4 +30,6 @@ Previously I had thought I had completed the first component. This was incorrect
 
 For the next component, I made the spring out of a basic cylinder shape which applied upward force to an object inside it's box collider when space is pressed. I used the "Ball" tag to ensure only the ball's rigidbody is affected by the force. The spring was fairly simple to create, and while working on this, I decided to begin the "Complete" project to test importing packages pre-emptively. After importing both the stage and the Spring, and minorly adjusting the scale, I realised that I had only tagged the ball with a "layer" and not a "Tag", requiring me to apply a new tag to it. Afterward, I realised my script was launching the ball towards the wall and clipping past it, requiring me to both alter the code, and place a respawn collider behind the stage as an additional failsafe.
 
-I also had to adjust the scaling of the walls and flippers to avoid both clipping and falling between cracks.
+I also had to adjust the scaling of the walls and flippers to avoid both clipping and falling between cracks. The colliders for the flippers were changed from cylinders to boxes for this very reason.
+
+The next component I designed was the Points tracker/UI. This will be altered by the final component created after this, which will give the player points upon contact. I started by creating a Canvas to impose the UI elements onto.
