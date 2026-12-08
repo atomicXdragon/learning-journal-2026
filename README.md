@@ -27,3 +27,7 @@ For the most part, this concludes my work on the first component, as I move on t
 ## 08 12 2026
 
 Previously I had thought I had completed the first component. This was incorrect, as I had forgotten to reset the ball positioning to the Plunger area once it fell past the flippers. The beginning of the class was spent correcting this before pushing it to the Github project. However, after adding this feature, I decided to texture all the visible objects to make this component feel more complete before moving on to Component 2.
+
+For the next component, I made the spring out of a basic cylinder shape which applied upward force to an object inside it's box collider when space is pressed. I used the "Ball" tag to ensure only the ball's rigidbody is affected by the force. The spring was fairly simple to create, and while working on this, I decided to begin the "Complete" project to test importing packages pre-emptively. After importing both the stage and the Spring, and minorly adjusting the scale, I realised that I had only tagged the ball with a "layer" and not a "Tag", requiring me to apply a new tag to it. Afterward, I realised my script was launching the ball towards the wall and clipping past it, requiring me to both alter the code, and place a respawn collider behind the stage as an additional failsafe.
+
+I also had to adjust the scaling of the walls and flippers to avoid both clipping and falling between cracks.
