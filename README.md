@@ -4,22 +4,26 @@
 
 From the beginning, I decided on a Pinball Machine Game to design and develop since it was both made of fairly understandable components, and was conceptually something I was really interested in personally.
 
-Work began on the Paddle (Flipper) component first (Unity project created.) I plan on working on the Paddles, Bumper/Kicker/Slingshot, Plunger and Point Tracker components next in no particular order.
+Work began on the flipper (Paddle3D) component first (Unity project created.) I plan on working on the flippers, Bumper/Kicker/Slingshot, Plunger and Point Tracker components next in no particular order.
 
 ## 24 11 2026
 
 After being delayed significantly by various obligations and illness, I'm properly beginning work on my project. For the first component, since I require the background and a ball to work alongside/test with, I will package them alongside the Pinball component. I will be following this specific "Pinball" tutorial for Unity (https://youtu.be/0gzakhQgptI) for the most part, before splitting apart from it as I have to design the project as multiple "component" projects.
 
-I began with spawning some primitives to make the wall behind the paddles, as well as the floor below the machine. When creating the ball, I applied a rigidbody component for physics, and increased the overall gravity in the project for more accurate ball movement. I kept making simple assets to shape out the pinball "stage" until I got to the paddles. After which I decided to take a break since I knew configuring the rotation might take me a long while.
+I began with spawning some primitives to make the wall behind the flippers, as well as the floor below the machine. When creating the ball, I applied a rigidbody component for physics, and increased the overall gravity in the project for more accurate ball movement. I kept making simple assets to shape out the pinball "stage" until I got to the flippers. After which I decided to take a break since I knew configuring the rotation might take me a long while.
 
 ## 1 12 2026
 
-Resuming my work, I began work on rotating the paddles on the stage. This was done through having the Hinge Joint component alongside some scripting and the inputActions component which allowed me to bind the rotation of the paddles to a key.
+Resuming my work, I began work on rotating the flippers on the stage. This was done through having the Hinge Joint component alongside some scripting and the inputActions component which allowed me to bind the rotation of the flippers to a key.
 
+- Collider trouble -
 
-# Collider trouble
-I had significant troubles due to an issue with the mesh collider of the paddle not responding to the ball. Switching to a box collider restored collision, but broke the rotation from the hinge joint.
+I had significant troubles due to an issue with the mesh collider of the flipper not responding to the ball. Switching to a box collider restored collision, but broke the rotation from the hinge joint.
 
-This left me quite puzzled for a few hours, and after consulting Paul and combing the internet, I eventually learned I could superimpose a child object over the flipper with a simpler collider, have that collide with the ball and make it invisible, giving the illusion of the paddle colliding. After applying some layer tags to both the Ball and the capsule collider child object, and altering layer collision properties in the physics settings in the project, I was able to have a seamless appearance of the paddles hitting the ball.
+This left me quite puzzled for a few hours, and after consulting Paul and combing the internet, I eventually learned I could superimpose a child object over the flipper with a simpler collider, have that collide with the ball and make it invisible, giving the illusion of the flipper colliding. After applying some layer tags to both the Ball and the capsule collider child object, and altering layer collision properties in the physics settings in the project, I was able to have a seamless appearance of the flippers hitting the ball.
 
 For the most part, this concludes my work on the first component, as I move on to the next which will be the Bumper/Kicker/Slingshot. I will attempt to label them with tags pre-emptively to make future scripting for mechanics such as points easier.
+
+## 08 12 2026
+
+Previously I had thought I had completed the first component. This was incorrect, as I had forgotten to reset the ball positioning to the Plunger area once it fell past the flippers. The beginning of the class was spent correcting this before pushing it to the Github project and moving on to Component 2.
