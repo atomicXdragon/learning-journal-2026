@@ -20,7 +20,7 @@ https://sketchfab.com/3d-models/pinball-flipper-bfc7207696b54d9d8f2a7a92676cf9db
 
 Resuming my work, I began work on rotating the flippers on the stage. This was done through having the Hinge Joint component alongside some scripting and the inputActions component which allowed me to bind the rotation of the flippers to a key.
 
-- Collider trouble -
+-- Collider trouble --
 
 I had significant troubles due to an issue with the mesh collider of the flipper not responding to the ball. Switching to a box collider restored collision, but broke the rotation from the hinge joint.
 
