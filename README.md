@@ -26,4 +26,4 @@ For the most part, this concludes my work on the first component, as I move on t
 
 ## 08 12 2026
 
-Previously I had thought I had completed the first component. This was incorrect, as I had forgotten to reset the ball positioning to the Plunger area once it fell past the flippers. The beginning of the class was spent correcting this before pushing it to the Github project and moving on to Component 2.
+Previously I had thought I had completed the first component. This was incorrect, as I had forgotten to reset the ball positioning to the Plunger area once it fell past the flippers. The beginning of the class was spent correcting this before pushing it to the Github project. However, after adding this feature, I decided to texture all the visible objects to make this component feel more complete before moving on to Component 2.
