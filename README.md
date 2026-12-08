@@ -46,4 +46,6 @@ It was at this point that I had realised that I had added next to no comments fo
         TextScore.text = "" + score;
     }
 
-taeswfsds
+Finally, my work on component 4 has began. Since both the bumper and slingshot are functionally similar, I decided to only create a bumper object and place in appropriate locations. The actual model was made by combining a series of cylinders. It partially resembled a purple Lego stud, which looked really appealing so I decided to keep that appearance.
+
+When scripting the bumper, The tutorial I had been following was creating issues due to incompatibility with the component-based design of this assignment. This meant that I had to figure out how to do this without a guide, as I had done for practically everything else past the initial stage creation. I did some scripting and tried to make use of the "ForceMode.Impulse" function to launch the ball, but also made use of ChatGPT once again to refine it since I was repeatedly having syntax errors. I also made the scoreValue from each bumper public, so it can be altered dynamically based on difficulty to reach a specific bumper.
