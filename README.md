@@ -12,6 +12,10 @@ After being delayed significantly by various obligations and illness, I'm proper
 
 I began with spawning some primitives to make the wall behind the flippers, as well as the floor below the machine. When creating the ball, I applied a rigidbody component for physics, and increased the overall gravity in the project for more accurate ball movement. I kept making simple assets to shape out the pinball "stage" until I got to the flippers. After which I decided to take a break since I knew configuring the rotation might take me a long while.
 
+After some time, I decided to remove the placeholder design for the flippers and replace them with a free 3D asset. I opened it in blender to export into a Unity-accepted form. This is the link to the obtained model:
+
+https://sketchfab.com/3d-models/pinball-flipper-bfc7207696b54d9d8f2a7a92676cf9db
+
 ## 1 12 2026
 
 Resuming my work, I began work on rotating the flippers on the stage. This was done through having the Hinge Joint component alongside some scripting and the inputActions component which allowed me to bind the rotation of the flippers to a key.
@@ -32,4 +36,14 @@ For the next component, I made the spring out of a basic cylinder shape which ap
 
 While working on this, I decided to begin the "Complete" project to test importing packages pre-emptively. After importing both the stage and the Spring, and minorly adjusting the scale, I realised that I had only tagged the ball with a "layer" and not a "Tag", requiring me to apply a new tag to it. Afterward, I realised my script was launching the ball towards the wall and clipping past it, requiring me to both alter the code, and place a respawn collider behind the stage as an additional failsafe. I also had to adjust the scaling of the walls and flippers to avoid both clipping and falling between cracks. The colliders for the flippers were changed from cylinders to boxes for this very reason.
 
-The next component I designed was the Points tracker/UI. This will be altered by the final component created after this, which will give the player points upon contact. I started by creating a Canvas to impose the UI elements onto.
+The next component I designed was the Points tracker/UI. This will be altered by the final component created after this, which will give the player points upon contact. I started by creating a Canvas to impose the UI elements onto. Within that, I created a panel which is tied to the corner of the screen and scales dynamically with the resolution. After making that, I placed my actual text for the score within the panel and gave it a gradient. This will be altered by an external script which updates the score based on the 4th component. This script is going to be placed in an additional empty object called "ScoreManager".
+
+It was at this point that I had realised that I had added next to no comments for clarity in my code, so when writing this next script for the "ScoreManager" object, I made sure to comment above each function. Here is an example:
+
+    // Visually updates the score for player clarity.
+    void UpdateScore()
+    {
+        TextScore.text = "" + score;
+    }
+
+taeswfsds
